@@ -76,7 +76,7 @@ sequenceDiagram
 - **SHA-256:** 0-199 byte arası her uzunlukta Python'un `hashlib` çıktısıyla karşılaştırma
 - **Diffie-Hellman:** RFC 3526 grubunun güvenli asal olduğunun doğrulanması
 - **Miller-Rabin:** Fermat testini kandıran Carmichael sayıları
-- **Klasik şifreler:** tüm anahtarlarla şifrele-çöz, Türkçe karakterler ve büyük/küçük harf
+- **Klasik şifreler:** şifrele-çöz (Sezar için tüm anahtarlar), Türkçe karakterler ve büyük/küçük harf
 
 Testler her push'ta Python 3.9 ve 3.13 ile GitHub Actions'ta çalışır.
 
