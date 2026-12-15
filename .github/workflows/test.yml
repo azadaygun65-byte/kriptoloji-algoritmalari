@@ -11,7 +11,7 @@ permissions:
 jobs:
   test:
     name: Python ${{ matrix.python }}
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04 # Python 3.9 daha yeni sürümlerde yok
     strategy:
       fail-fast: false
       matrix:
